@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shifa Services | Counselling, Psychotherapy & Family Support</title>
+<meta name="description" content="Shifa Services provides counselling, psychotherapy, family support, consultation, workshops, and spiritually aware care for individuals, couples, youth, families, and communities." />
+<meta name="keywords" content="Shifa Services, counselling, psychotherapy, family counselling, marriage counselling, Muslim family counselling, child welfare support, premarital counselling, therapeutic workshops, mental health and spirituality, culturally sensitive counselling" />
+<meta name="author" content="Shifa Services" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://shifaservices.com/" />
+<meta name="theme-color" content="#2a3a2e" />
+
+<!-- Favicons -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+<link rel="shortcut icon" href="favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Shifa Services" />
+<meta property="og:title" content="Shifa Services | Counselling, Psychotherapy & Family Support" />
+<meta property="og:description" content="Thoughtful, culturally and spiritually aware counselling and family support — for individuals, couples, youth, families, and communities." />
+<meta property="og:url" content="https://shifaservices.com/" />
+<meta property="og:image" content="https://shifaservices.com/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="en_CA" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Shifa Services | Counselling, Psychotherapy & Family Support" />
+<meta name="twitter:description" content="Thoughtful, culturally and spiritually aware counselling and family support." />
+<meta name="twitter:image" content="https://shifaservices.com/og-image.jpg" />
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Shifa Services",
+  "description": "Counselling, psychotherapy, family support, and workshops with a culturally and spiritually aware approach.",
+  "url": "https://shifaservices.com/",
+  "image": "https://shifaservices.com/og-image.jpg",
+  "areaServed": "Canada",
+  "serviceType": [
+    "Individual Counselling",
+    "Couples & Marriage Counselling",
+    "Family Counselling",
+    "Premarital Counselling",
+    "Youth & Adolescent Counselling",
+    "Child Welfare & Family Support",
+    "Therapeutic Workshops",
+    "Clinical Consultation"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Manrope:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel" src="components.jsx"></script>
+<script type="text/babel" src="data.jsx"></script>
+<script type="text/babel" src="page-home.jsx"></script>
+<script type="text/babel" src="page-others.jsx"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+
+<script type="text/babel">
+const { useState, useEffect } = React;
+
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "palette": "ivory-forest",
+  "headingFont": "Lora",
+  "bodyFont": "Inter",
+  "heroVariant": "editorial"
+}/*EDITMODE-END*/;
+
+const PALETTES = {
+  "ivory-forest": {
+    label: "Ivory & Forest",
+    "--ivory": "#F4EFE6", "--cream": "#FBF7EF", "--sand": "#E8DFCC",
+    "--sage": "#8B9A82", "--forest": "#3A4A3A", "--forest-deep": "#2A372A",
+    "--taupe": "#A89684", "--charcoal": "#2B2B26",
+    "--gold": "#B89B5E", "--gold-soft": "#C9B687"
+  },
+  "warm-taupe": {
+    label: "Warm Taupe",
+    "--ivory": "#EFE7DA", "--cream": "#F7EFE0", "--sand": "#E3D3AD",
+    "--sage": "#A8927A", "--forest": "#5C6B4F", "--forest-deep": "#3D3A33",
+    "--taupe": "#A8927A", "--charcoal": "#3D3A33",
+    "--gold": "#B89B5E", "--gold-soft": "#D9C9A8"
+  },
+  "deep-sage": {
+    label: "Deep Sage",
+    "--ivory": "#FAF6EE", "--cream": "#F4EFE2", "--sand": "#D9C9A8",
+    "--sage": "#7A8A6E", "--forest": "#243024", "--forest-deep": "#1F2A1F",
+    "--taupe": "#9A8770", "--charcoal": "#1F1E1A",
+    "--gold": "#B9A678", "--gold-soft": "#D9C9A8"
+  }
+};
+
+const HEADING_FONTS = {
+  "Lora": "'Lora', Georgia, serif",
+  "Cormorant Garamond": "'Cormorant Garamond', Georgia, serif",
+  "Playfair Display": "'Playfair Display', Georgia, serif"
+};
+
+const BODY_FONTS = {
+  "Manrope": "'Manrope', system-ui, sans-serif",
+  "Inter": "'Inter', system-ui, sans-serif",
+  "Plus Jakarta Sans": "'Plus Jakarta Sans', system-ui, sans-serif"
+};
+
+function applyTweaks(t) {
+  const p = PALETTES[t.palette] || PALETTES["ivory-forest"];
+  const root = document.documentElement;
+  Object.entries(p).forEach(([k, v]) => {
+    if (k.startsWith('--')) root.style.setProperty(k, v);
+  });
+  root.style.setProperty('--serif', HEADING_FONTS[t.headingFont] || HEADING_FONTS.Lora);
+  root.style.setProperty('--sans', BODY_FONTS[t.bodyFont] || BODY_FONTS.Manrope);
+}
+
+function App() {
+  const [page, setPage] = useState('home');
+  const [tweaks, setTweak] = useTweaks(TWEAK_DEFAULTS);
+
+  useEffect(() => { applyTweaks(tweaks); }, [tweaks]);
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [page]);
+
+  const navigate = (p) => setPage(p);
+
+  return (
+    <>
+      <Header currentPage={page} onNavigate={navigate} />
+      {page === 'home' && <HomePage onNavigate={navigate} heroVariant={tweaks.heroVariant} />}
+      {page === 'about' && <AboutPage onNavigate={navigate} />}
+      {page === 'services' && <ServicesPage onNavigate={navigate} />}
+      {page === 'team' && <TeamPage onNavigate={navigate} />}
+      {page === 'workshops' && <WorkshopsPage onNavigate={navigate} />}
+      {page === 'faq' && <FAQPage onNavigate={navigate} />}
+      {page === 'contact' && <ContactPage onNavigate={navigate} />}
+      <Footer onNavigate={navigate} />
+
+      <TweaksPanel title="Tweaks">
+        <TweakSection title="Palette">
+          <TweakRadio
+            value={tweaks.palette}
+            onChange={(v) => setTweak('palette', v)}
+            options={[
+              { value: 'ivory-forest', label: 'Ivory & Forest' },
+              { value: 'warm-taupe', label: 'Warm Taupe' },
+              { value: 'deep-sage', label: 'Deep Sage' }
+            ]}
+          />
+        </TweakSection>
+        <TweakSection title="Heading font">
+          <TweakSelect
+            value={tweaks.headingFont}
+            onChange={(v) => setTweak('headingFont', v)}
+            options={[
+              { value: 'Lora', label: 'Lora' },
+              { value: 'Cormorant Garamond', label: 'Cormorant Garamond' },
+              { value: 'Playfair Display', label: 'Playfair Display' }
+            ]}
+          />
+        </TweakSection>
+        <TweakSection title="Body font">
+          <TweakSelect
+            value={tweaks.bodyFont}
+            onChange={(v) => setTweak('bodyFont', v)}
+            options={[
+              { value: 'Manrope', label: 'Manrope' },
+              { value: 'Inter', label: 'Inter' },
+              { value: 'Plus Jakarta Sans', label: 'Plus Jakarta Sans' }
+            ]}
+          />
+        </TweakSection>
+        <TweakSection title="Hero variant">
+          <TweakRadio
+            value={tweaks.heroVariant}
+            onChange={(v) => setTweak('heroVariant', v)}
+            options={[
+              { value: 'editorial', label: 'Editorial split' },
+              { value: 'centered', label: 'Centered' },
+              { value: 'image', label: 'Full image' }
+            ]}
+          />
+        </TweakSection>
+      </TweaksPanel>
+    </>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#2a3a2e"></rect>
+  <text x="32" y="42" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="40" font-style="italic" font-weight="600" fill="#fbf7ef" text-anchor="middle">S</text>
+  <path d="M 18 50 A 14 14 0 0 0 46 50" stroke="#c9b687" stroke-width="2.5" stroke-linecap="round" fill="none"></path>
+</svg>
